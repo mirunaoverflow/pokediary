@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Point3D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="750.0" prefWidth="1336.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pokediary.OldEntriesControl">
+<ImageView fitHeight="768.0" fitWidth="1336.0" layoutX="104.0" layoutY="-4.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+   <Image url="@../img/background.png" />
+</ImageView>
+<AnchorPane layoutX="190.0" layoutY="52.0" prefHeight="1026.0" prefWidth="1576.0">
+<ImageView fitHeight="665.0" fitWidth="1036.0" layoutX="10.0" layoutY="29.0" pickOnBounds="true" preserveRatio="true">
+   <Image url="@../img/Notepad.png" />
+</ImageView>
+<Button layoutX="993.0" layoutY="35.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#openHomepage" opacity="0.0" prefHeight="42.0" prefWidth="39.0" text="X" textFill="RED" />
+<ListView fx:id="diaryList" layoutX="18.0" layoutY="116.0" prefHeight="499.0" prefWidth="205.0" />
+<Text layoutX="244.0" layoutY="135.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date:" wrappingWidth="60.462890625">
+   <font>
+      <Font name="Consolas" size="14.0" />
+   </font>
+</Text>
+<Text fx:id="dateDiary" layoutX="288.0" layoutY="135.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" " wrappingWidth="299.462890625">
+   <font>
+      <Font name="Consolas" size="14.0" />
+   </font>
+</Text>
+<ImageView cache="true" fitHeight="197.0" fitWidth="262.0" layoutX="700.0" layoutY="120.0" pickOnBounds="true" preserveRatio="true">
+   <Image url="@../img/Todo.jpg" />
+</ImageView>
+<ListView fx:id="histoTasklist" layoutX="709.0" layoutY="148.0" prefHeight="158.0" prefWidth="243.0" />
+<ImageView fx:id="feeling" fitHeight="145.0" fitWidth="187.0" layoutX="399.0" layoutY="169.0" pickOnBounds="true" preserveRatio="true" />
+<Text fill="#5e5454" layoutX="724.0" layoutY="134.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tasks done">
+   <font>
+      <Font name="Consolas" size="14.0" />
+   </font>
+</Text>
+<TextArea fx:id="entryDiary" editable="false" layoutX="244.0" layoutY="325.0" prefHeight="280.0" prefWidth="722.0">
+   <font>
+      <Font name="Consolas Italic" size="12.0" />
+   </font>
+</TextArea>
+<Text layoutX="426.0" layoutY="162.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Feeling of the day" />
+<Text fx:id="notask" layoutX="709.0" layoutY="213.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" " textAlignment="CENTER" wrappingWidth="243.0">
+   <font>
+      <Font name="Consolas Bold" size="12.0" />
+   </font>
+</Text>
+<Text fx:id="hiddentext" fontSmoothingType="LCD" layoutX="244.0" layoutY="394.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Click on one of the entries to see more details about them!" textAlignment="CENTER" wrappingWidth="722.0">
+   <font>
+      <Font name="Consolas Bold" size="24.0" />
+   </font>
+</Text>
+<Text fx:id="comment" layoutX="237.0" layoutY="212.0" rotate="-42.5" strokeType="OUTSIDE" strokeWidth="0.0" text=" " wrappingWidth="166.9814109802246">
+   <rotationAxis>
+      <Point3D x="10.0" z="1.0" />
+   </rotationAxis>
+   <font>
+      <Font size="18.0" />
+   </font>
+</Text>
+   <Button layoutX="15.0" layoutY="78.0" mnemonicParsing="false" onAction="#cantUseThat" opacity="0.0" prefHeight="40.0" prefWidth="298.0" text="cantuse" />
+
+</AnchorPane>
+   <Button layoutX="-2.0" layoutY="687.0" mnemonicParsing="false" onAction="#openShop" opacity="0.0" prefHeight="61.0" prefWidth="147.0" text="shop" />
+
+</AnchorPane>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="682.0" prefWidth="1335.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pokediary.ShopControl">
+
+
+    <ImageView fitHeight="752.0" fitWidth="1336.0" layoutX="-1.0" layoutY="-66.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <Image url="@../img/background.png" />
+    </ImageView>
+    <AnchorPane layoutX="196.0" layoutY="147.0" prefHeight="535.0" prefWidth="1000.0">
+        <ImageView fitHeight="747.0" fitWidth="941.0" layoutX="25.0" layoutY="-70.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../img/Notepad.png" />
+        </ImageView>
+        <ImageView fitHeight="492.0" fitWidth="801.0" layoutX="90.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+            <Image url="@../img/shelves.png" />
+        </ImageView>
+
+        <Button layoutX="923.0" layoutY="-62.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#openHomepage" opacity="0.0" prefHeight="36.0" prefWidth="36.0" text="X" textFill="RED" />
+        <Text layoutX="109.0" layoutY="37.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Eggs - 90 pts" textAlignment="CENTER" wrappingWidth="367.0338134765625">
+            <font>
+                <Font name="Consolas" size="36.0" />
+            </font>
+        </Text>
+        <Text layoutX="508.0" layoutY="39.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Accessories - 180 pts" textAlignment="CENTER" wrappingWidth="365.72265625">
+            <font>
+                <Font name="Consolas" size="36.0" />
+            </font>
+        </Text>
+        <Text layoutX="26.0" layoutY="3.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Shop" textAlignment="CENTER" wrappingWidth="924.390625">
+            <font>
+                <Font name="Consolas" size="36.0" />
+            </font>
+        </Text>
+      <Button layoutX="29.0" layoutY="-26.0" mnemonicParsing="false" onAction="#cantUseThat" opacity="0.0" prefHeight="36.0" prefWidth="271.0" text="cantuse" />
+      <ImageView fitHeight="129.0" fitWidth="65.0" layoutX="140.0" layoutY="75.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/egg.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="129.0" fitWidth="65.0" layoutX="260.0" layoutY="75.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/egg.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="129.0" fitWidth="65.0" layoutX="380.0" layoutY="75.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/egg.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="129.0" fitWidth="65.0" layoutX="140.0" layoutY="184.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/egg.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="129.0" fitWidth="65.0" layoutX="260.0" layoutY="184.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/egg.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="129.0" fitWidth="65.0" layoutX="380.0" layoutY="184.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/egg.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="135.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Litten Egg">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="254.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Rowlet Egg">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="373.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Popplio Egg">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="127.0" layoutY="274.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Chimchar Egg">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="251.0" layoutY="274.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Turtwig Egg">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="377.0" layoutY="274.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Piplup Egg">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Button layoutX="134.0" layoutY="70.0" mnemonicParsing="false" onAction="#buyEgg" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="egglitten" userData="20"/>
+      <Button layoutX="253.0" layoutY="71.0" mnemonicParsing="false" onAction="#buyEgg" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="eggrowlet" userData="19"/>
+      <Button layoutX="374.0" layoutY="71.0" mnemonicParsing="false" onAction="#buyEgg" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="eggpopplio" userData="21"/>
+      <Button layoutX="134.0" layoutY="180.0" mnemonicParsing="false" onAction="#buyEgg" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="eggchimchar" userData="23"/>
+      <Button layoutX="253.0" layoutY="180.0" mnemonicParsing="false" onAction="#buyEgg" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="eggturtwig" userData="22"/>
+      <Button layoutX="374.0" layoutY="180.0" mnemonicParsing="false" onAction="#buyEgg" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="eggpiplup" userData="24"/>
+      <ImageView fitHeight="92.0" fitWidth="77.0" layoutX="539.0" layoutY="74.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/halo.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="67.0" fitWidth="65.0" layoutX="657.0" layoutY="75.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/heart.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="108.0" fitWidth="144.0" layoutX="739.0" layoutY="73.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/sparkles.png" />
+         </image>
+      </ImageView>
+      <Text layoutX="562.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Halo">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="671.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Heart">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="786.0" layoutY="159.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sparkles">
+         <font>
+            <Font name="Consolas Bold" size="14.0" />
+         </font>
+      </Text>
+      <Button layoutX="538.0" layoutY="70.0" mnemonicParsing="false" onAction="#buyAccessory" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="haloshop" userData="3" />
+      <Button layoutX="652.0" layoutY="70.0" mnemonicParsing="false" onAction="#buyAccessory" opacity="0.0" prefHeight="74.0" prefWidth="77.0" text="heartshop" userData="2" />
+      <Button layoutX="753.0" layoutY="70.0" mnemonicParsing="false" onAction="#buyAccessory" opacity="0.0" prefHeight="74.0" prefWidth="110.0" text="sparklesshop" userData="1" />
+    </AnchorPane>
+    <ImageView fitHeight="201.0" fitWidth="376.0" layoutX="946.0" layoutY="477.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@../img/shoppoints.png" />
+    </ImageView>
+    <Text fx:id="nbpoints" layoutX="1007.0" layoutY="576.0" strokeType="OUTSIDE" strokeWidth="0.0" text="You have 0 points !">
+        <font>
+            <Font name="Consolas" size="25.0" />
+        </font>
+    </Text>
+   <Button layoutX="1286.0" layoutY="484.0" mnemonicParsing="false" onAction="#cantClose" opacity="0.0" prefHeight="30.0" prefWidth="30.0" text="close" />
+
+</AnchorPane>

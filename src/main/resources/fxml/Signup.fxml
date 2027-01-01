@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="rootPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pokediary.SignupControl">
+    <ImageView fitHeight="768.0" fitWidth="1336.0" layoutX="104.0" layoutY="-4.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+        <Image url="@../img/background.png" />
+    </ImageView>
+    <ImageView fitHeight="1492.0" fitWidth="600.0" layoutX="368.0" layoutY="118.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@../img/signup.png" />
+    </ImageView>
+    <ImageView fitHeight="240.0" fitWidth="434.0" layoutX="466.0" layoutY="450.0" pickOnBounds="true" preserveRatio="true">
+        <Image url="@../img/Pokemonsbg.png" />
+    </ImageView>
+    <TextField fx:id="txtUsernameSignup" layoutX="494.0" layoutY="316.0" prefHeight="31.0" prefWidth="349.0" promptText="username" />
+    <PasswordField fx:id="txtPasswordSignup" layoutX="494.0" layoutY="357.0" prefHeight="31.0" prefWidth="349.0" promptText="password" />
+    <Button fx:id="SignupBTN" layoutX="634.0" layoutY="405.0" mnemonicParsing="false" onAction="#Signup" text="Signup" />
+    <Button layoutX="931.0" layoutY="128.0" mnemonicParsing="false" onAction="#openConnectionPage" text="X" />
+   <Button layoutY="688.0" mnemonicParsing="false" onAction="#needLogin" opacity="0.0" prefHeight="61.0" prefWidth="144.0" text="shopbtn" />
+</AnchorPane>

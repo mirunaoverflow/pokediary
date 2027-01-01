@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="537.0" prefWidth="1336.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pokediary.HomepageControl">
+   <ImageView fitHeight="768.0" fitWidth="1336.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.5" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+      <Image url="@../img/background.png" />
+   </ImageView>
+   <AnchorPane layoutX="838.0" layoutY="45.0" prefHeight="297.0" prefWidth="468.0">
+      <ImageView fitHeight="468.0" fitWidth="402.0" layoutX="61.0" layoutY="-3.0" pickOnBounds="true" preserveRatio="true">
+         <Image url="@../img/Todo.jpg" />
+      </ImageView>
+      <Text fill="#65541e" layoutX="106.0" layoutY="18.0" strokeType="OUTSIDE" strokeWidth="0.0" text="To do list" wrappingWidth="156.0">
+         <font>
+            <Font name="Consolas" size="18.0" />
+         </font>
+      </Text>
+      <TextField fx:id="descriptionField" layoutX="69.0" layoutY="31.0" prefHeight="25.0" prefWidth="218.0" promptText="New task" />
+      <Button layoutX="389.0" layoutY="31.0" onAction="#addTask" text="Add Task" />
+      <ListView fx:id="taskList" layoutX="69.0" layoutY="64.0" prefHeight="211.0" prefWidth="386.0" />
+      <ComboBox fx:id="difficulty" layoutX="293.0" layoutY="31.0" prefHeight="18.0" prefWidth="89.0" promptText="Difficulty" />
+
+      <Text fx:id="nbPoints" fill="#65541e" layoutX="277.0" layoutY="289.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Total points:" wrappingWidth="156.0">
+         <font>
+            <Font name="Consolas" size="14.0" />
+         </font>
+      </Text>
+      <Button layoutX="432.0" layoutY="-5.0" mnemonicParsing="false" onAction="#cantClose" opacity="0.0" prefHeight="29.0" prefWidth="31.0" text="close" />
+
+   </AnchorPane>
+   <AnchorPane layoutX="316.0" layoutY="362.0" prefHeight="390.0" prefWidth="608.0">
+      <ImageView fitHeight="376.0" fitWidth="581.0" layoutX="80.0" pickOnBounds="true" preserveRatio="true" AnchorPane.bottomAnchor="0.0">
+         <Image url="@../img/Notepad.png" />
+      </ImageView>
+      <Text layoutX="91.0" layoutY="139.0" strokeType="OUTSIDE" strokeWidth="0.0" text="My Diary &lt;3" textAlignment="CENTER" wrappingWidth="559.03515625">
+         <font>
+            <Font name="Consolas" size="48.0" />
+         </font>
+      </Text>
+      <Button layoutX="124.0" layoutY="212.0" maxWidth="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#openOldEntries" prefHeight="51.0" prefWidth="195.0" text="Old entries">
+         <font>
+            <Font name="Consolas" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="449.0" layoutY="212.0" maxWidth="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#openNewEntry" prefHeight="51.0" prefWidth="156.0" text="New entry">
+         <font>
+            <Font name="Consolas" size="24.0" />
+         </font>
+      </Button>
+      <Button layoutX="590.0" layoutY="19.0" mnemonicParsing="false" onAction="#cantClose" opacity="0.0" prefHeight="0.0" prefWidth="67.0" text="close" />
+      <Button layoutX="84.0" layoutY="42.0" mnemonicParsing="false" onAction="#cantUseThat2" opacity="0.0" prefHeight="7.0" prefWidth="167.0" text="cantuse" />
+   </AnchorPane>
+   <Button layoutY="676.0" maxWidth="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#openShop" opacity="0.0" prefHeight="70.0" prefWidth="147.0" text="Button" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" />
+   <AnchorPane layoutX="46.0" layoutY="32.0" prefHeight="457.0" prefWidth="322.0">
+      <children>
+         <ImageView fitHeight="469.0" fitWidth="308.0" layoutX="14.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+               <Image url="@../img/eggpadshadow.png" />
+            </image>
+         </ImageView>
+          <ImageView fx:id="ivPokeSprite" fitHeight="359.0" fitWidth="178.0" layoutX="103.0" layoutY="166.0" pickOnBounds="true" preserveRatio="true">
+          </ImageView>
+          <ImageView fx:id="halo" visible="false" fitHeight="100.0" fitWidth="100.0" layoutX="125.0" layoutY="125.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image url="@../img/halo.png" />
+              </image>
+          </ImageView>
+          <ImageView fx:id="sparkles" visible="false" fitHeight="170.0" fitWidth="170.0" layoutX="115.0" layoutY="226.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image url="@../img/sparkles.png" />
+              </image>
+          </ImageView>
+          <ImageView fx:id="heart" visible="false" fitHeight="90.0" fitWidth="90.0" layoutX="214.0" layoutY="276.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image url="@../img/heart.png" />
+              </image>
+          </ImageView>
+         <Button layoutX="10.0" layoutY="373.0" mnemonicParsing="false" onAction="#cantUseThat" opacity="0.0" prefHeight="82.0" prefWidth="315.0" text="nocolor" />
+         <Button layoutX="14.0" layoutY="31.0" mnemonicParsing="false" onAction="#cantUseThat" opacity="0.0" prefHeight="248.0" prefWidth="62.0" text="Button" />
+         <Button layoutX="85.0" layoutY="28.0" mnemonicParsing="false" onAction="#cantUseThat" opacity="0.0" prefHeight="26.0" prefWidth="174.0" text="Button" />
+         <Button layoutX="253.0" layoutY="8.0" mnemonicParsing="false" onAction="#cantClose" opacity="0.0" prefHeight="0.0" prefWidth="67.0" text="close" />
+          <ImageView fitHeight="26.0" fitWidth="184.0" layoutX="21.0" layoutY="427.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image url="@../img/bar.png" />
+              </image>
+          </ImageView>
+          <Text fx:id="barreBonheur" layoutX="101.0" layoutY="443.0" strokeType="OUTSIDE" strokeWidth="0.0" text="0 / 0">
+              <font>
+                  <Font name="Consolas" size="14.0" />
+              </font>
+          </Text>
+          <ImageView fitHeight="82.0" fitWidth="112.0" layoutX="210.0" layoutY="470.0" pickOnBounds="true" preserveRatio="true">
+              <image>
+                  <Image url="@../img/inventoryicon.png" />
+              </image>
+          </ImageView>
+          <Text fill="WHITE" layoutX="214.0" layoutY="565.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Inventory">
+              <font>
+                  <Font name="Consolas Bold" size="14.0" />
+              </font>
+          </Text>
+          <Button layoutX="202.0" layoutY="477.0" mnemonicParsing="false" onAction="#openInventory" opacity="0.0" prefHeight="95.0" prefWidth="90.0" text="changepkmn" />
+      </children>
+   </AnchorPane>
+    <ImageView fitHeight="223.0" fitWidth="257.0" layoutX="1075.0" layoutY="340.0" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@../img/clippy.png" />
+        </image>
+    </ImageView>
+    <ImageView fitHeight="30.0" fitWidth="131.0" layoutX="1092.0" layoutY="356.0" pickOnBounds="true" preserveRatio="true">
+        <image>
+            <Image url="@../img/blank.png" />
+        </image>
+    </ImageView>
+    <Text layoutX="1081.0" layoutY="366.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Do more tasks to make your Pokemon happy ! It may even evolve !" textAlignment="CENTER" wrappingWidth="236.40000000000003">
+        <font>
+            <Font name="Consolas" size="14.0" />
+        </font>
+    </Text>
+   <ImageView fitHeight="284.0" fitWidth="377.0" layoutX="480.0" layoutY="52.0" pickOnBounds="true" preserveRatio="true">
+      <image>
+         <Image url="@../img/quotes.jpg" />
+      </image>
+   </ImageView>
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="WHITE" height="47.0" layoutX="498.0" layoutY="275.0" stroke="WHITE" strokeType="INSIDE" width="335.0" />
+   <Text fill="#196b57" layoutX="480.0" layoutY="92.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Random quote" textAlignment="CENTER" wrappingWidth="377.0">
+      <font>
+         <Font name="Consolas Bold" size="18.0" />
+      </font>
+   </Text>
+   <Text fx:id="quot" layoutX="496.0" layoutY="294.0" strokeType="OUTSIDE" strokeWidth="0.0" text="quote"  textAlignment="CENTER" wrappingWidth="345.0">
+      <font>
+         <Font name="Consolas Italic" size="12.0" />
+      </font>
+   </Text>
+
+</AnchorPane>
